@@ -1,0 +1,9 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+	cout << "My name is Shin Liu\n";
+	cout << "My major is CS"<< endl;
+	system("pause");
+	return 0;
+}
